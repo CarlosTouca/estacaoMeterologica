@@ -120,9 +120,9 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 
 Para alimentar a placa ESP32, é utilizado um módulo conversor elevador de tensão (*Step-Up DC/DC*), responsável por elevar a tensão de saída de 3,7 V para 5 V, fornecendo a alimentação necessária ao microcontrolador.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/Bateria%20e%20StepUP.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/Bateria%20e%20StepUP.png)" alt="Banco de baterias e conversor Step-Up" width="65%">
-\</p>
+</p>
 
 ### 2. Sensor SCD40
 
@@ -149,9 +149,9 @@ O sensor UVM-30A é utilizado para detectar a intensidade da radiação ultravio
 - `GND`: referência comum do circuito.
 - `OUT`: sinal de saída conectado ao pino D1 do ESP32.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/UVM30A.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/UVM30A.png)" alt="Sensor de radiação ultravioleta UVM-30A" width="45%">
-\</p>
+</p>
 
 ### 4. Sensor de Luminosidade
 
@@ -197,7 +197,7 @@ Sua comunicação com o ESP32 é realizada por meio do barramento I²C.
 - `SDA`: GPIO 22 do ESP32.
 
 <p align="center">
-&#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/f3bb301dc5b21527d462e4f3b7fc6aa927526879/BME680.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/f3bb301dc5b21527d462e4f3b7fc6aa927526879/BME680.png)" alt="Sensor ambiental BME680" width="45%">
+&#x20; <img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/f3bb301dc5b21527d462e4f3b7fc6aa927526879/BME680.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/f3bb301dc5b21527d462e4f3b7fc6aa927526879/BME680.png)" alt="Sensor ambiental BME680" width="45%">
 </p>
 
 ### 7. Conversor Step-Up DC/DC
@@ -212,7 +212,7 @@ O conversor Step-Up DC/DC é responsável por elevar a tensão fornecida pelo ba
 - `Vout-`: saída negativa de alimentação.
 
 <p align="center">
-&#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png)" alt="Conversor elevador de tensão Step-Up DC/DC" width="45%">
+&#x20; <img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png)" alt="Conversor elevador de tensão Step-Up DC/DC" width="45%">
 </p>
 
 ### 8. Anemômetro
@@ -224,7 +224,7 @@ O anemômetro é utilizado para medir a velocidade do vento por meio dos sinais 
 - `OUT`: saída do sinal de medição.
 - `GND`: referência comum do circuito.
 
-\<p align="center">   \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/450d3e730df53e311bb23042a6749a540389583d/img/Anem%C3%B4metro.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/450d3e730df53e311bb23042a6749a540389583d/img/Anem%C3%B4metro.png)" alt="Anemômetro utilizado na estação" width="55%"> \</p>
+<p align="center">   <img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/450d3e730df53e311bb23042a6749a540389583d/img/Anem%C3%B4metro.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/450d3e730df53e311bb23042a6749a540389583d/img/Anem%C3%B4metro.png)" alt="Anemômetro utilizado na estação" width="55%"> </p>
 
 ### 9. Pluviômetro
 
@@ -249,7 +249,7 @@ O pluviômetro é responsável por medir o volume de precipitação. Seu funcion
 
 O tripé foi desenvolvido para servir como estrutura de sustentação da estação meteorológica, permitindo a fixação dos componentes e sensores necessários para a realização das medições ambientais.
 
-<p align="center">   \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg)" alt="Protótipo do tripé de sustentação" width="65%"> </p>
+<p align="center">   <img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg)" alt="Protótipo do tripé de sustentação" width="65%"> </p>
 
 #### Peças da estrutura
 
@@ -264,7 +264,7 @@ O tripé foi desenvolvido para servir como estrutura de sustentação da estaç�
 #### 1. Fotografia Ortogonal
 
 <p align="center">
-&#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg)" alt="Vista ortogonal da estrutura da estação meteorológica" width="65%">
+&#x20; <img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg)" alt="Vista ortogonal da estrutura da estação meteorológica" width="65%">
 </p>
 
 ---
