@@ -1,6 +1,6 @@
 # 🌦️ Estação Meteorológica de Baixo Custo
 
-**Projeto desenvolvido pelo Grupo de Pesquisa em Automação e Sistemas (GPADS)**
+**Projeto desenvolvido pelo Grupo GPADS**
 
 ---
 
