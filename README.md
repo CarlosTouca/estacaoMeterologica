@@ -106,9 +106,9 @@ As conexões estão organizadas principalmente em dois grupos:
 
 ### Diagrama de Pinagem
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/435a500b69bacd23df8b9db047c62a8f28f74e0f/PINAGEM%20ESP%2032.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/435a500b69bacd23df8b9db047c62a8f28f74e0f/PINAGEM%20ESP%2032.png)" alt="Diagrama de pinagem do ESP32" width="65%">
-\</p>
+</p>
 
 ---
 
@@ -135,9 +135,9 @@ O módulo SCD40 é utilizado para monitorar a concentração de dióxido de carb
 - `SCL`: GPIO 23 do ESP32.
 - `SDA`: GPIO 22 do ESP32.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/SCD-40.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/SCD-40.png)" alt="Módulo sensor SCD40" width="45%">
-\</p>
+</p>
 
 ### 3. Sensor de UV
 
@@ -164,9 +164,9 @@ O sensor BH1750 é responsável por medir a intensidade luminosa do ambiente. A 
 - `SCL`: GPIO 23 do ESP32.
 - `SDA`: GPIO 22 do ESP32.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/bh1750.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/bh1750.png)" alt="Sensor de luminosidade BH1750" width="45%">
-\</p>
+</p>
 
 ### 5. Módulo RTC
 
@@ -179,9 +179,9 @@ O módulo DS1307 (RTC) é utilizado para realizar o controle de data e horário,
 - `SCL`: GPIO 23 do ESP32.
 - `SDA`: GPIO 22 do ESP32.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/RTC.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/RTC.png)" alt="Módulo RTC DS1307" width="45%">
-\</p>
+</p>
 
 ### 6. Sensor BME680
 
@@ -196,9 +196,9 @@ Sua comunicação com o ESP32 é realizada por meio do barramento I²C.
 - `SCL`: GPIO 23 do ESP32.
 - `SDA`: GPIO 22 do ESP32.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/f3bb301dc5b21527d462e4f3b7fc6aa927526879/BME680.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/f3bb301dc5b21527d462e4f3b7fc6aa927526879/BME680.png)" alt="Sensor ambiental BME680" width="45%">
-\</p>
+</p>
 
 ### 7. Conversor Step-Up DC/DC
 
@@ -211,9 +211,9 @@ O conversor Step-Up DC/DC é responsável por elevar a tensão fornecida pelo ba
 - `Vout+`: saída positiva de 5 V.
 - `Vout-`: saída negativa de alimentação.
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png](https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png)" alt="Conversor elevador de tensão Step-Up DC/DC" width="45%">
-\</p>
+</p>
 
 ### 8. Anemômetro
 
@@ -249,7 +249,7 @@ O pluviômetro é responsável por medir o volume de precipitação. Seu funcion
 
 O tripé foi desenvolvido para servir como estrutura de sustentação da estação meteorológica, permitindo a fixação dos componentes e sensores necessários para a realização das medições ambientais.
 
-\<p align="center">   \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg)" alt="Protótipo do tripé de sustentação" width="65%"> \</p>
+<p align="center">   \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg)" alt="Protótipo do tripé de sustentação" width="65%"> </p>
 
 #### Peças da estrutura
 
@@ -263,9 +263,9 @@ O tripé foi desenvolvido para servir como estrutura de sustentação da estaç�
 
 #### 1. Fotografia Ortogonal
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg](https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg)" alt="Vista ortogonal da estrutura da estação meteorológica" width="65%">
-\</p>
+</p>
 
 ---
 
