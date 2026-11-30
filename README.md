@@ -90,3 +90,7 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 
 * `Vin-` / `Vin+`: bateria de **3,7V**
 * `Vout-` / `Vout+`: saída de **5V** para ESP32
+
+<p align="center">
+<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/de5a84e3e91d0f47f6d15b0e3b600a844731b66a/STEP%20UP.png" alt="Descrição da imagem" width="30%">
+</p>
