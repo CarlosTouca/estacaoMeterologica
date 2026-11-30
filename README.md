@@ -10,12 +10,8 @@ A estação meteorológica é composta por um microcontrolador ESP32, responsáv
 
 ## Componentes e Materiais
 | Componentes | Especificação |
-| Componentes | Especificação |
-| Componentes | Especificação |
-| Componentes | Especificação |
-| Componentes | Especificação |
-| Componentes | Especificação |
-
+| 1 | 2 |
+| 3 | 4 |
 
 ## Descrição das pinagens e conexões
 
