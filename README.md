@@ -10,10 +10,21 @@ A estação meteorológica é composta por um microcontrolador ESP32, responsáv
 
 ## Componentes e Materiais
 
-| Componentes | Especificação |
-| 1 | 2 |
-| 3 | 4 |
-
+| Componente | Especificação |
+|---|---|
+| ESP32 | Microcontrolador responsável pelo processamento e envio dos dados |
+| BME680 | Sensor de temperatura, umidade, pressão atmosférica e gases |
+| SCD40 | Sensor de concentração de CO₂ |
+| BH1750 | Sensor de luminosidade |
+| UVM-30A | Sensor de radiação ultravioleta (UV) |
+| DS1307 | Módulo de relógio de tempo real (RTC) |
+| INA219 | Sensor de tensão e corrente elétrica |
+| Módulo MicroSD | Armazenamento local de dados |
+| Anemômetro | Medição da velocidade do vento |
+| Pluviômetro | Medição do volume de precipitação |
+| Baterias 18650 | Três células de 3,7 V e 2200 mAh cada |
+| Conversor Step-Up DC/DC | Elevação da tensão para 5 V |
+| Painel solar | Alimentação e recarga do banco de baterias |
 ## Descrição das pinagens e conexões
 
 A estação meteorológica utiliza um ESP32 como unidade central de processamento, responsável pela comunicação com os sensores e módulos periféricos. As conexões estão organizadas principalmente em dois grupos: o barramento I²C, compartilhado por vários sensores, e as conexões individuais utilizadas pelos módulos de medição.
