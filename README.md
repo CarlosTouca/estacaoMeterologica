@@ -133,9 +133,22 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg" alt="Descrição da imagem" width="40%">
 </p>
 
+### Peças
+
+     * Suporte Central Inferior
+     
+     * Suporte Central Superior
+     
+     * Anexos das Barras de Base
+     
+     * Rosca Central
+     
+     * Suporte de Cruzamento
+
+
 ## Estrutura da Estação
 
-### * Foto Ortogonal
+### 1. Foto Ortogonal
 
 <p align="center">
 <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg" alt="Descrição da imagem" width="40%">
