@@ -25,6 +25,7 @@ A estação meteorológica é composta por um microcontrolador ESP32, responsáv
 | Baterias 18650 | Três células de 3,7 V e 2200 mAh cada |
 | Conversor Step-Up DC/DC | Elevação da tensão para 5 V |
 | Painel solar | Alimentação e recarga do banco de baterias |
+
 ## Descrição das pinagens e conexões
 
 A estação meteorológica utiliza um ESP32 como unidade central de processamento, responsável pela comunicação com os sensores e módulos periféricos. As conexões estão organizadas principalmente em dois grupos: o barramento I²C, compartilhado por vários sensores, e as conexões individuais utilizadas pelos módulos de medição.
@@ -114,10 +115,31 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 
 ### ANEMÔMETRO 
 
+* `OUT`
+* `GND` 
 
 
 ### PLUVIÔMETRO
 
-
+* `SIG`
+* `GND` 
 
 ## Tripé de Sustentação
+
+
+
+## Estrutura da Estação
+
+### * Foto Ortogonal
+
+<p align="center">
+<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/7422b6f412d200abbdc28c34b7d2e18d9ec1ede4/img/FOTO%20ORTO%20ESTA%C3%87%C3%83O.jpeg" alt="Descrição da imagem" width="40%">
+</p>
+
+## Esquemático completo
+
+
+
+## Tratamento de Dados
+
+
