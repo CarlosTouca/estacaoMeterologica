@@ -129,7 +129,9 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 
 ## Tripé de Sustentação
 
-
+<p align="center">
+<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/c9480429da74028363562c9c3bc3497f5529a0ad/img/Trip%C3%A9.jpeg" alt="Descrição da imagem" width="40%">
+</p>
 
 ## Estrutura da Estação
 
