@@ -9,10 +9,8 @@ A estação meteorológica de baixo custo foi concebida para registrar variávei
 1. Os sensores realizam medições das grandezas para as quais foram projetados.
 2. O ESP32 consulta os módulos conectados e organiza as leituras.
 3. O firmware pode aplicar conversões, validações e identificação temporal.
-4. Os dados podem ser enviados a um dashboard e, quando habilitado, registrados localmente.
-5. As leituras ficam disponíveis para acompanhamento e análise.
-
-O fluxo acima descreve a arquitetura pretendida. Frequência de amostragem, protocolo de comunicação, formato dos dados, tratamento de falhas e política de armazenamento precisam ser documentados a partir do firmware efetivamente utilizado.
+4. Os dados são enviados a um dashboard e, quando habilitado, registrados localmente.
+5. As leituras ficam disponíveis no cartão SD para acompanhamento e análise.
 
 ## 3. Interfaces conhecidas
 
