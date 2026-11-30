@@ -8,13 +8,21 @@ As estações meteorológicas de baixo custo representam uma alternativa acessí
 
 A estação meteorológica é composta por um microcontrolador ESP32, responsável por processar os dados coletados pelos sensores e enviá-los para um dashboard, onde as informações podem ser visualizadas e acompanhadas. O sistema monitora oito variáveis: umidade, temperatura, concentração de CO₂, luminosidade, índice UV, pressão atmosférica, velocidade do vento (anemômetro) e volume de chuva (pluviômetro). Sua alimentação energética é realizada por um conjunto de três baterias de 2.200 mAh, recarregadas por meio de uma placa solar. Dessa forma, a estação utiliza energia solar para manter seu funcionamento e realizar o monitoramento contínuo das condições ambientais.
 
+## Componentes e Materiais
+| Componentes | Especificação |
+| Componentes | Especificação |
+| Componentes | Especificação |
+| Componentes | Especificação |
+| Componentes | Especificação |
+| Componentes | Especificação |
+
 
 ## Descrição das pinagens e conexões
 
 A estação meteorológica utiliza um ESP32 como unidade central de processamento, responsável pela comunicação com os sensores e módulos periféricos. As conexões estão organizadas principalmente em dois grupos: o barramento I²C, compartilhado por vários sensores, e as conexões individuais utilizadas pelos módulos de medição.
 
 ### Conexões dos sensores e módulos
-| Função  | Pino D| Destino |
+| Função  | Pino D | Destino |
 | ------------- | ------------- | -------------|
 | BME680  | D22 e D23| |Dados de Temperatura|
 | INA219  | D22 e D23  |Dados de consumo|
@@ -95,3 +103,12 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/de5a84e3e91d0f47f6d15b0e3b600a844731b66a/STEP%20UP.png" alt="Descrição da imagem" width="30%">
 </p>
 
+### ANEMÔMETRO 
+
+
+
+### PLUVIÔMETRO
+
+
+
+## Tripé de Sustentação
