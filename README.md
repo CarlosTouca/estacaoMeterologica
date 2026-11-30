@@ -135,15 +135,15 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 
 ### Peças
 
-     * Suporte Central Inferior
+   * Suporte Central Inferior
      
-     * Suporte Central Superior
+   * Suporte Central Superior
      
-     * Anexos das Barras de Base
+   * Anexos das Barras de Base
      
-     * Rosca Central
-     
-     * Suporte de Cruzamento
+   * Rosca Central
+
+   * Suporte de Cruzamento
 
 
 ## Estrutura da Estação
