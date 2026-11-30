@@ -35,7 +35,7 @@ A estação meteorológica utiliza um ESP32 como unidade central de processament
 O banco de armazenamento de energia é composto por três baterias do tipo 18650, ligadas em paralelo, cada uma com capacidade de 2.200 mAh e tensão nominal de 3,7 V. Para alimentar a placa ESP32, é utilizado um módulo conversor elevador de tensão (Step-Up DC/DC), responsável por elevar a tensão de saída de 3,7 V para 5 V, fornecendo a alimentação necessária ao microcontrolador.
 
 <p align="center">
-<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/Bateria%20e%20StepUP.png" alt="Descrição da imagem" width="30%">
+<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/Bateria%20e%20StepUP.png" alt="Descrição da imagem" width="50%">
 </p>
 
 ### MÓDULO SCD 
@@ -45,7 +45,7 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 * `SDA`: **GPIO 22** da ESP32
  
 <p align="center">
-<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/SCD-40.png" alt="Descrição da imagem" width="50%">
+<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/7235ee98b3dd74fedf7992b969f1d134b0d32eb8/SCD-40.png" alt="Descrição da imagem" width="30%">
 </p>
 
 ### SENSOR DE UV
