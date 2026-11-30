@@ -1,0 +1,26 @@
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+secrets.h
+config.local.h
+private_config.h
+
+# Arquivos temporários/compilação
+.vscode/
+.idea/
+.pio/
+build/
+.cache/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.tmp
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
