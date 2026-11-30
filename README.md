@@ -213,7 +213,7 @@ O conversor Step-Up DC/DC é responsável por elevar a tensão fornecida pelo ba
 - `Vout-`: saída negativa de alimentação.
 
 <p align="center">
-  <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/33c26419561a7d041c30b115eba600eff1b06110/STEP%20UP.png" alt="Conversor elevador de tensão Step-Up DC/DC" width="30%">
+  <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/4d584b7524245c20765d899701c66ebb4916c8a1/STEP%20UP.png" alt="Conversor elevador de tensão Step-Up DC/DC" width="30%">
 </p>
 
 ### 8. Anemômetro
