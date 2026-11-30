@@ -118,6 +118,9 @@ O banco de armazenamento de energia é composto por três baterias do tipo 18650
 * `OUT`
 * `GND` 
 
+<p align="center">
+<img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/450d3e730df53e311bb23042a6749a540389583d/img/Anem%C3%B4metro.png" alt="Descrição da imagem" width="40%">
+</p>
 
 ### PLUVIÔMETRO
 
