@@ -224,9 +224,10 @@ O anemômetro é utilizado para medir a velocidade do vento por meio dos sinais 
 
 - `OUT`: saída do sinal de medição.
 - `GND`: referência comum do circuito.
+- Divisor de tensão com Resistores de 4,7k e 1k
 
 <p align="center">
-  <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/450d3e730df53e311bb23042a6749a540389583d/img/Anem%C3%B4metro.png" alt="Anemômetro utilizado na estação" width="30%">
+  <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/8280a85e6a80e4845647e1e38d7d19b068c88725/img/anemometro_estilo_tinkercad.png" alt="Anemômetro utilizado na estação" width="30%">
 </p>
 
 ### 9. Pluviômetro
