@@ -243,7 +243,10 @@ O pluviômetro é responsável por medir o volume de precipitação. Seu funcion
 
 ## 📐 Esquemático Eletrônico
 
-> **Adicione aqui o esquemático completo do circuito da estação meteorológica.**
+
+<p align="center">
+  <img src="https://github.com/CarlosTouca/estacaoMeterologica/blob/ed1f4d278fccd2b65f5f79faaebe693b70947cbc/img/esquematico_organizado.png" alt="Vista ortogonal da estrutura da estação meteorológica" width="40%">
+</p>
 
 ---
 
